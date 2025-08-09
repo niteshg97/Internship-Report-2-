@@ -11,13 +11,12 @@
 
 ---
 
-> 🧾 **Full Internship Report (PDF)** is available in `docs/` — see **Full Report ** at the end of this README.
 
 ## 🛰️ Overview
 This project develops **multi-modal teleoperation and learning-based control** for the **Kinova Gen3 7-DOF robotic manipulator**.  
 It integrates **joystick control**, **WebXR smartphone-based control**, **VR arm control**, and **Dockerized dataset collection** for **Learning from Demonstration (LfD)** and **Reinforcement Learning (RL)**.
 
-> 🧾 **Full Internship Report (PDF)** is included — see [`TIH_internship_report_final.pdf`](TIH_internship_report_final.pdf)
+> 🧾 **Full Internship Report (PDF)** is available in `docs/` — see **Full Report ** at the end of this README.
 
 ---
 
