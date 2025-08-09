@@ -123,8 +123,30 @@ M(q)q̈ + C(q, q̇)q̇ + g(q) = τ
 - **Episode storage** in compressed HDF5 format with metadata indexing.
 
 ---
+## 🎤 Conference Presentation — AIR 2025
+We presented this work at **Advances in Robotics (AIR) 2025**, the 7th International Conference of the Robotics Society.  
+
+### 📸 Presentation Images
+<img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/1a048a9b-3596-4c39-918f-f9c47043e017" />
+
+Me and my team presenting our work at AIR 2025.
+
+
+---
+
+## 🎥 Live Demonstration Video
+[![Demo Video](figures/demo_thumbnail.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID) 
+
+
+https://github.com/user-attachments/assets/498c17ef-4c51-4a11-91f6-73e737634cdc
+
+
+---
 
 ## 🧾 Proposal Report
 [📥 Download Internship Report (2) (PDF)](https://drive.google.com/file/d/1YieuR_Db4jGT74_50nm9J-envAUBwatc/view?usp=drive_link)
 
 ---
+
+
+
